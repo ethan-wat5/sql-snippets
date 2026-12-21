@@ -1,0 +1,6 @@
+# sql-snippets (ethan-wat5) local ignores
+*.db
+*.sqlite
+.pytest_cache/
+.idea/
+.env.local
